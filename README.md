@@ -4,6 +4,11 @@ This is a safe practice repository for learning the GitHub workflow with Codex.
 
 ## Test Text
 
+- 반건우
+- 이 테스트 텍스트
+- 다양한 테스트 글자 추가
+- README 수정 흐름 확인
+- feat/ex_add 브랜치 테스트
 - 한서
 - 테스트 글자 삽입
 - Codex로 README.md 수정 테스트
